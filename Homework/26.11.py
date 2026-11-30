@@ -26,6 +26,8 @@ for N in range(1, 10_000):
     else:
         R = R[-3:] + '46'
     R = int(R, 8)
+    if N in (12, 777):
+        print(R, N)
     if R == N:
         ans.append(N)
 
