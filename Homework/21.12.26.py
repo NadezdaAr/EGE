@@ -38,7 +38,7 @@ for x1, x2, x3, x4 in product([0,1], repeat=4):
 ##################################
 from itertools import product
 ans = []
-for pos, val in enumerate(product(sorted('СИМВОЛ'), repeat=5)):
+for pos, val in enumerate(product(sorted('СИМВОЛ'), repeat=5), start=1):
     if val[0] not in 'ОС' and val.count('В') == 1 and val.count('С') <= 1:
         if pos % 2 != 0:
             ans.append(pos)
